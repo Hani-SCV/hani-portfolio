@@ -411,6 +411,8 @@ function PortfolioSection() {
             ].map(({ key, Icon, action }) => (
               <button
                 key={key}
+                type="button"
+                aria-label={key === "prev" ? "이전 슬라이드" : "다음 슬라이드"}
                 className="bg-background z-10 flex h-8 w-8 items-center justify-center rounded-full shadow-[0_4px_0_#101016]"
                 onClick={action}
                 onMouseEnter={(e) =>
